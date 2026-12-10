@@ -1,0 +1,38 @@
+name: hbl_vault_mobile
+description: HBL CA-CAD Vault Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client
+  http: ^1.2.1
+
+  # Secure storage for tokens
+  flutter_secure_storage: ^9.2.2
+
+  # UUID for idempotency keys
+  uuid: ^4.4.0
+
+  # SharedPreferences for non-sensitive settings
+  shared_preferences: ^2.2.3
+
+  # State management
+  provider: ^6.1.2
+
+  # Mobile scanner (barcode/QR via camera)
+  mobile_scanner: ^5.2.3
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
